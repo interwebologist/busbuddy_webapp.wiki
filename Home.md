@@ -1,6 +1,6 @@
 #Bus Buddy Flask App - Arrive On Time
 
-![bus buddy](ispeakcomputer.com/images/busbuddyapp.png)
+![bus buddy](http://www.ispeakcomputer.com/images/busbuddyapp.png)
 This application pulls the real time data from Denvers RTD transit system. The application finds the arrival times of all the buses on the road. 
 
 This is based on my other application Here. I wrote this one using object-oriented design.
