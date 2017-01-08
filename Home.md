@@ -2,9 +2,7 @@
 
 ![bus buddy](http://www.ispeakcomputer.com/images/busbuddyapp.png)
 
-This application pulls the real time data from Denvers RTD transit system. The application finds the arrival times of all the buses on the road. Data stored in a postgres sql database.
-
-Written in OOP
+This application pulls the real time data from Denvers RTD transit system. The application finds the arrival times of all the buses on the road and stores them in the database. Users request bus times from the database in order to find their stops next arrival times.
 
 #Motivation
 
@@ -16,4 +14,5 @@ requests
 time
 sqlalchemy
 psycopg2
+postgres
 
