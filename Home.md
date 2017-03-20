@@ -1,4 +1,4 @@
-# Bus Buddy Flask App - Arrive On Time
+# Bus Buddy - Arrive On Time
 
 ![bus buddy](http://www.ispeakcomputer.com/images/busbuddyapp.png)
 
