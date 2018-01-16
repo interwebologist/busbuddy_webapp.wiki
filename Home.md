@@ -1,6 +1,6 @@
 # Bus Buddy - Arrive On Time
 
-![bus buddy](http://www.ispeakcomputer.com/images/busbuddyapp.png)
+![bus buddy](http://www.ispeakcomputer.com/resume/images/busbuddyapp.png)
 
 # Bus Buddy Flask App - Arrive On Time
 
